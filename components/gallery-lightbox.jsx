@@ -6,7 +6,7 @@ import Image from "next/image";
 import { X, ChevronLeft, ChevronRight, Play, Film } from "lucide-react";
 
 /**
- * GalleryGrid — Responsive media grid with full-screen Lightbox supporting Photos & Videos.
+ * GalleryGrid - Responsive media grid with full-screen Lightbox supporting Photos & Videos.
  *
  * Video Thumbnail Fix:
  *  - Appends #t=0.1 & preload="metadata" to video URLs to force browser first-frame thumbnail decoding.
@@ -132,7 +132,7 @@ export function GalleryGrid({ images }) {
                   sizes="75vw"
                   className="object-contain"
                   style={{ animation: "galleryFadeIn 0.3s ease-out" }}
-                  priority
+                  
                 />
               )}
             </div>
@@ -202,7 +202,7 @@ export function GalleryGrid({ images }) {
               />
             </div>
           </div>,
-          document.body
+          document.body,
         )
       : null;
 
@@ -311,7 +311,7 @@ export function GalleryGrid({ images }) {
 }
 
 /**
- * VideoShowcaseModal — Home Page Video Reel component playing 1 video at a time in a pop-up modal.
+ * VideoShowcaseModal - Home Page Video Reel component playing 1 video at a time in a pop-up modal.
  */
 export function VideoShowcaseModal({ videos }) {
   const [activeVideo, setActiveVideo] = useState(null);
@@ -369,7 +369,7 @@ export function VideoShowcaseModal({ videos }) {
               </div>
             </div>
           </div>,
-          document.body
+          document.body,
         )
       : null;
 

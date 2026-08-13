@@ -8,7 +8,7 @@ import { GoldButton } from "./gold-button";
 import { useTheme } from "./theme-provider";
 
 /**
- * PreFooterCta — Reusable luxury pre-footer CTA section with background video.
+ * PreFooterCta - Reusable luxury pre-footer CTA section with background video.
  * Adapts dynamically to Light and Dark themes.
  */
 export function PreFooterCta({
@@ -16,7 +16,7 @@ export function PreFooterCta({
   title = "Ready for an",
   highlightTitle = "Unforgettable",
   titleAfter = "Experience?",
-  description = "Whether it's a family weekend, a milestone celebration, or a corporate retreat — create memories that last a lifetime at Black Gold Farmhouse.",
+  description = "Whether it's a family weekend, a milestone celebration, or a corporate retreat - create memories that last a lifetime at Black Gold Farmhouse.",
   primaryCtaLabel = "Book Your Stay",
   primaryCtaHref = "/book-now",
   secondaryCtaLabel = "Contact Us",

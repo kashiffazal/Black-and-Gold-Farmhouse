@@ -3,12 +3,19 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, ArrowRight, Clock, ChevronRight } from "lucide-react";
+import {
+  Phone,
+  Mail,
+  MapPin,
+  ArrowRight,
+  Clock,
+  ChevronRight,
+} from "lucide-react";
 import { Instagram, Facebook, TikTok } from "./icons";
 import { GoldButton } from "./gold-button";
 
 /**
- * SiteFooter — Premium footer with 4-column grid layout.
+ * SiteFooter - Premium footer with 4-column grid layout.
  *
  * Columns:
  *  1. Brand logo, tagline, social icons
@@ -32,8 +39,7 @@ export function SiteFooter() {
       {/* ── Main Content ─────────────────────────────────────────────── */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-20 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
-
-          {/* Column 1 — Brand */}
+          {/* Column 1 - Brand */}
           <div className="space-y-6 lg:pr-8">
             <Link href="/" className="inline-block group">
               <Image
@@ -45,7 +51,7 @@ export function SiteFooter() {
               />
             </Link>
             <p className="text-white/60 text-sm leading-relaxed max-w-xs">
-              Karachi&apos;s premier luxury farmhouse — where exclusive privacy
+              Karachi&apos;s premier luxury farmhouse - where exclusive privacy
               meets extraordinary family entertainment. Create memories that
               last a lifetime.
             </p>
@@ -84,7 +90,7 @@ export function SiteFooter() {
             </div>
           </div>
 
-          {/* Column 2 — Quick Links */}
+          {/* Column 2 - Quick Links */}
           <div>
             <h4 className="text-gold uppercase tracking-[0.2em] text-xs font-semibold mb-8">
               Explore
@@ -110,7 +116,7 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 3 — Contact */}
+          {/* Column 3 - Contact */}
           <div>
             <h4 className="text-gold uppercase tracking-[0.2em] text-xs font-semibold mb-8">
               Contact
@@ -122,9 +128,12 @@ export function SiteFooter() {
                 </div>
                 <div>
                   <p className="text-white/80 font-medium text-xs leading-snug">
-                    Black Gold Farm, Goth Ghulam Mohammad Jokhio Goth, Gadap Town, Karachi, Pakistan
+                    Black Gold Farm, Goth Ghulam Mohammad Jokhio Goth, Gadap
+                    Town, Karachi, Pakistan
                   </p>
-                  <p className="text-gold/70 text-[11px] mt-1">15 mins from Airport</p>
+                  <p className="text-gold/70 text-[11px] mt-1">
+                    15 mins from Airport
+                  </p>
                 </div>
               </li>
               <li className="flex items-start group">
@@ -132,13 +141,22 @@ export function SiteFooter() {
                   <Phone className="w-4 h-4" />
                 </div>
                 <div className="space-y-0.5">
-                  <a href="tel:+923332973045" className="hover:text-gold transition-colors block text-xs">
+                  <a
+                    href="tel:+923332973045"
+                    className="hover:text-gold transition-colors block text-xs"
+                  >
                     +92 333 2973045
                   </a>
-                  <a href="tel:+923212181167" className="hover:text-gold transition-colors block text-xs">
+                  <a
+                    href="tel:+923212181167"
+                    className="hover:text-gold transition-colors block text-xs"
+                  >
                     +92 321 2181167
                   </a>
-                  <a href="tel:+923350754418" className="hover:text-gold transition-colors block text-xs">
+                  <a
+                    href="tel:+923350754418"
+                    className="hover:text-gold transition-colors block text-xs"
+                  >
                     +92 335 0754418
                   </a>
                 </div>
@@ -147,7 +165,10 @@ export function SiteFooter() {
                 <div className="w-9 h-9 rounded-full bg-gold/10 flex items-center justify-center text-gold mr-3 shrink-0 group-hover:bg-gold/20 transition-colors">
                   <Mail className="w-4 h-4" />
                 </div>
-                <a href="mailto:info@blackgoldfarmhouse.com" className="hover:text-gold transition-colors text-xs sm:text-sm">
+                <a
+                  href="mailto:info@blackgoldfarmhouse.com"
+                  className="hover:text-gold transition-colors text-xs sm:text-sm"
+                >
                   info@blackgoldfarmhouse.com
                 </a>
               </li>
@@ -157,13 +178,15 @@ export function SiteFooter() {
                 </div>
                 <div>
                   <p className="text-white/80 text-xs">Open Daily</p>
-                  <p className="text-white/40 text-xs">Check-in 2 PM · Check-out 12 PM</p>
+                  <p className="text-white/40 text-xs">
+                    Check-in 2 PM · Check-out 12 PM
+                  </p>
                 </div>
               </li>
             </ul>
           </div>
 
-          {/* Column 4 — Newsletter + CTA */}
+          {/* Column 4 - Newsletter + CTA */}
           <div>
             <h4 className="text-gold uppercase tracking-[0.2em] text-xs font-semibold mb-8">
               Stay in Touch
@@ -172,7 +195,10 @@ export function SiteFooter() {
               Subscribe for exclusive seasonal packages, event updates, and
               special offers delivered to your inbox.
             </p>
-            <form className="relative mb-8" onSubmit={(e) => e.preventDefault()}>
+            <form
+              className="relative mb-8"
+              onSubmit={(e) => e.preventDefault()}
+            >
               <input
                 type="email"
                 placeholder="Your email address"
@@ -189,7 +215,12 @@ export function SiteFooter() {
             </form>
 
             {/* Quick book CTA */}
-            <GoldButton href="/book-now" variant="fill" size="full" className="!py-3 text-xs">
+            <GoldButton
+              href="/book-now"
+              variant="fill"
+              size="full"
+              className="!py-3 text-xs"
+            >
               Book Your Stay
             </GoldButton>
           </div>
@@ -201,10 +232,16 @@ export function SiteFooter() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row justify-between items-center text-xs text-white/40 space-y-3 md:space-y-0">
           <p>&copy; {currentYear} Black Gold Farmhouse. All rights reserved.</p>
           <div className="flex space-x-6">
-            <Link href="/privacy" className="hover:text-white/70 transition-colors">
+            <Link
+              href="/privacy"
+              className="hover:text-white/70 transition-colors"
+            >
               Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-white/70 transition-colors">
+            <Link
+              href="/terms"
+              className="hover:text-white/70 transition-colors"
+            >
               Terms of Service
             </Link>
           </div>

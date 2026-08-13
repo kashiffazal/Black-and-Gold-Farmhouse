@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 /**
- * SmoothScroll — Powered by Lenis (https://github.com/darkroomengineering/lenis)
+ * SmoothScroll - Powered by Lenis (https://github.com/darkroomengineering/lenis)
  *
  * Lenis gives the browser scroll a premium "ease-out" feel:
  *   → Starts at full speed instantly
@@ -22,7 +22,7 @@ export function SmoothScroll() {
         // 1.2 = smooth luxury feel | 0.8 = snappier
         duration: 1.2,
 
-        // Easing function: easeOutQuart — starts fast, decelerates smoothly
+        // Easing function: easeOutQuart - starts fast, decelerates smoothly
         // t=0 → t=1 maps scroll progress to position
         easing: (t) => 1 - Math.pow(1 - t, 4),
 
@@ -48,6 +48,6 @@ export function SmoothScroll() {
     };
   }, []);
 
-  // Purely behavioural — renders nothing to the DOM
+  // Purely behavioural - renders nothing to the DOM
   return null;
 }

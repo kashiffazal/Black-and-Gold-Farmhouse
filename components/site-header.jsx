@@ -10,7 +10,7 @@ import { Menu, X, Phone, Mail } from "lucide-react";
 import { Instagram, Facebook, TikTok } from "./icons";
 
 /**
- * SiteHeader — Fixed top navigation with:
+ * SiteHeader - Fixed top navigation with:
  * - Desktop: utility bar (email, phone, socials) + centered logo with split nav + Book Now CTA
  * - Mobile: logo left + circular icon buttons (theme toggle, hamburger) on right
  * - Mobile Menu: full-screen black overlay with large uppercase nav links and gold Book Now CTA
@@ -146,7 +146,6 @@ export function SiteHeader() {
                   alt="Black Gold Farmhouse"
                   fill
                   className="object-contain object-left"
-                  priority
                 />
               </div>
             </Link>
@@ -177,7 +176,6 @@ export function SiteHeader() {
                   alt="Black Gold Farmhouse"
                   fill
                   className="object-contain"
-                  priority
                 />
               </div>
             </Link>
@@ -193,18 +191,22 @@ export function SiteHeader() {
                   {link.name}
                 </Link>
               ))}
-              <GoldButton href="/book-now" variant="fill" className="px-6 !py-2.5">
+              <GoldButton
+                href="/book-now"
+                variant="fill"
+                className="px-6 !py-2.5"
+              >
                 Book Now
               </GoldButton>
             </nav>
 
             {/* ── Mobile Right Controls (theme + hamburger) ── */}
             <div className="lg:hidden flex items-center gap-2">
-              {/* Theme toggle — gold circular button */}
+              {/* Theme toggle - gold circular button */}
               <div className="w-10 h-10 rounded-full border border-gold/70 text-gold flex items-center justify-center transition-colors hover:border-gold">
                 <ThemeToggle iconOnly />
               </div>
-              {/* Hamburger / Close — gold circular button */}
+              {/* Hamburger / Close - gold circular button */}
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 aria-label="Toggle navigation menu"
@@ -242,16 +244,15 @@ export function SiteHeader() {
                 alt="Black Gold Farmhouse"
                 fill
                 className="object-contain object-left"
-                priority
               />
             </div>
           </Link>
           <div className="flex items-center gap-2">
-            {/* Theme toggle — gold circular */}
+            {/* Theme toggle - gold circular */}
             <div className="w-10 h-10 rounded-full border border-gold/70 text-gold flex items-center justify-center hover:border-gold transition-colors">
               <ThemeToggle iconOnly />
             </div>
-            {/* Close button — gold circular */}
+            {/* Close button - gold circular */}
             <button
               onClick={() => setMobileMenuOpen(false)}
               aria-label="Close menu"
@@ -278,7 +279,7 @@ export function SiteHeader() {
               >
                 {link.name}
               </Link>
-              {/* Hairline divider — uses theme border colour */}
+              {/* Hairline divider - uses theme border colour */}
               <div className="h-[1px] bg-border" />
             </div>
           ))}

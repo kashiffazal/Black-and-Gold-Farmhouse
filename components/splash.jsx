@@ -33,7 +33,7 @@ export function Splash() {
       }`}
     >
       <div className="absolute inset-0 stars-bg pointer-events-none" />
-      
+
       <div className="relative z-10 flex flex-col items-center">
         <div className="float-y mb-8">
           <Image
@@ -42,10 +42,9 @@ export function Splash() {
             width={200}
             height={200}
             className="w-40 md:w-56 h-auto"
-            priority
           />
         </div>
-        
+
         <div className="mt-6 flex flex-col items-center">
           <p className="text-gold uppercase tracking-[0.4em] text-xs shimmer">
             Loading Experience
@@ -55,11 +54,15 @@ export function Splash() {
           </div>
         </div>
       </div>
-      
+
       <style jsx>{`
         @keyframes scale-x {
-          0% { transform: scaleX(0); }
-          100% { transform: scaleX(1); }
+          0% {
+            transform: scaleX(0);
+          }
+          100% {
+            transform: scaleX(1);
+          }
         }
       `}</style>
     </div>

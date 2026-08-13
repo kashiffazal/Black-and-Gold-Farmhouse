@@ -21,7 +21,7 @@ import { GoldButton } from "./gold-button";
 import { useTheme } from "./theme-provider";
 
 /**
- * SiteFooter — Ultra-Luxury Executive Footer with Equal Column Height Baseline Alignment.
+ * SiteFooter - Ultra-Luxury Executive Footer with Equal Column Height Baseline Alignment.
  * Dynamically styled for BOTH Light & Dark modes.
  */
 export function SiteFooter() {
@@ -81,7 +81,6 @@ export function SiteFooter() {
       {/* ── Main Content Grid with Equal Column Baseline Height ──────── */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-16 pb-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 items-stretch">
-          
           {/* Column 1: Brand & Bio (4 Cols) */}
           <div className="lg:col-span-4 flex flex-col justify-between h-full pr-0 lg:pr-6">
             <div>
@@ -99,7 +98,10 @@ export function SiteFooter() {
                   isLight ? "text-slate-700" : "text-white/70"
                 }`}
               >
-                Karachi&apos;s premier luxury farmhouse — where exclusive privacy meets extraordinary family entertainment. Unrivaled hospitality, pristine swimming pools, and 24/7 power generator backup.
+                Karachi&apos;s premier luxury farmhouse - where exclusive
+                privacy meets extraordinary family entertainment. Unrivaled
+                hospitality, pristine swimming pools, and 24/7 power generator
+                backup.
               </p>
             </div>
 
@@ -157,7 +159,8 @@ export function SiteFooter() {
           <div className="lg:col-span-2 flex flex-col justify-between h-full">
             <div>
               <h4 className="text-gold uppercase tracking-[0.25em] text-xs font-semibold mb-6 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-gold inline-block" /> Explore
+                <span className="w-2 h-2 rounded-full bg-gold inline-block" />{" "}
+                Explore
               </h4>
               <ul className="space-y-3">
                 {[
@@ -200,7 +203,8 @@ export function SiteFooter() {
           <div className="lg:col-span-3 flex flex-col justify-between h-full">
             <div>
               <h4 className="text-gold uppercase tracking-[0.25em] text-xs font-semibold mb-6 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-gold inline-block" /> Executive Contact
+                <span className="w-2 h-2 rounded-full bg-gold inline-block" />{" "}
+                Executive Contact
               </h4>
               <ul className="space-y-4 text-xs">
                 <li className="flex items-start group">
@@ -237,7 +241,10 @@ export function SiteFooter() {
                         isLight ? "text-slate-900" : "text-white"
                       }`}
                     >
-                      +92 333 2973045 <span className="text-[10px] text-gold font-normal">(Primary)</span>
+                      +92 333 2973045{" "}
+                      <span className="text-[10px] text-gold font-normal">
+                        (Primary)
+                      </span>
                     </a>
                     <a
                       href="tel:+923212181167"
@@ -245,7 +252,8 @@ export function SiteFooter() {
                         isLight ? "text-slate-700" : "text-white/50"
                       }`}
                     >
-                      +92 321 2181167 <span className="text-[10px] opacity-60">(Line 2)</span>
+                      +92 321 2181167{" "}
+                      <span className="text-[10px] opacity-60">(Line 2)</span>
                     </a>
                     <a
                       href="tel:+923350754418"
@@ -253,7 +261,8 @@ export function SiteFooter() {
                         isLight ? "text-slate-700" : "text-white/50"
                       }`}
                     >
-                      +92 335 0754418 <span className="text-[10px] opacity-60">(Line 3)</span>
+                      +92 335 0754418{" "}
+                      <span className="text-[10px] opacity-60">(Line 3)</span>
                     </a>
                   </div>
                 </li>
@@ -306,17 +315,22 @@ export function SiteFooter() {
           <div className="lg:col-span-3 flex flex-col justify-between h-full">
             <div>
               <h4 className="text-gold uppercase tracking-[0.25em] text-xs font-semibold mb-6 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-gold inline-block" /> VIP Reservations
+                <span className="w-2 h-2 rounded-full bg-gold inline-block" />{" "}
+                VIP Reservations
               </h4>
               <p
                 className={`text-xs mb-4 leading-relaxed font-light ${
                   isLight ? "text-slate-700" : "text-white/60"
                 }`}
               >
-                Receive exclusive seasonal package releases and priority date booking access directly.
+                Receive exclusive seasonal package releases and priority date
+                booking access directly.
               </p>
 
-              <form className="relative mb-5" onSubmit={(e) => e.preventDefault()}>
+              <form
+                className="relative mb-5"
+                onSubmit={(e) => e.preventDefault()}
+              >
                 <input
                   type="email"
                   placeholder="Enter email for VIP updates..."
@@ -336,7 +350,13 @@ export function SiteFooter() {
                 </button>
               </form>
 
-              <GoldButton href="/book-now" variant="fill" beam size="full" className="!py-3 text-xs uppercase tracking-[0.2em]">
+              <GoldButton
+                href="/book-now"
+                variant="fill"
+                beam
+                size="full"
+                className="!py-3 text-xs uppercase tracking-[0.2em]"
+              >
                 Book Your Stay
               </GoldButton>
             </div>
@@ -357,7 +377,6 @@ export function SiteFooter() {
               </a>
             </div>
           </div>
-
         </div>
       </div>
 
@@ -372,7 +391,13 @@ export function SiteFooter() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center text-xs space-y-3 sm:space-y-0">
           <p className="font-light">
             &copy; {currentYear}{" "}
-            <strong className={isLight ? "text-slate-900 font-semibold" : "text-white font-medium"}>
+            <strong
+              className={
+                isLight
+                  ? "text-slate-900 font-semibold"
+                  : "text-white font-medium"
+              }
+            >
               Black Gold Farmhouse
             </strong>
             . All rights reserved.

@@ -1,14 +1,21 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { useTheme } from "./theme-provider";
-import { MapPin, Navigation, Moon, Sun, RefreshCw, ExternalLink } from "lucide-react";
-import { Reveal } from "./reveal";
+import { useTheme } from "../../../../components/theme-provider";
+import {
+  MapPin,
+  Navigation,
+  Moon,
+  Sun,
+  RefreshCw,
+  ExternalLink,
+} from "lucide-react";
+import { Reveal } from "../../../../components/reveal";
 
 const GOOGLE_MAPS_LINK = "https://maps.app.goo.gl/rKQcQ96cM2bsT7ne9?g_st=ipc";
 
 /**
- * ContactMapSection — Interactive Google Map with Dark / Light Theme Toggle.
+ * ContactMapSection - Interactive Google Map with Dark / Light Theme Toggle.
  *
  * Features:
  * - Auto-syncs with global site theme (Dark / Light)
@@ -25,13 +32,11 @@ export function ContactMapSection() {
   }, []);
 
   // Determine effective map theme
-  const isDark =
-    mapMode === "dark" || (mapMode === "auto" && theme === "dark");
+  const isDark = mapMode === "dark" || (mapMode === "auto" && theme === "dark");
 
   return (
     <section className="py-20 bg-muted/60 border-t border-border relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
         {/* Section Header */}
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-10">
@@ -42,7 +47,8 @@ export function ContactMapSection() {
               Find Us on Google Maps
             </h2>
             <p className="text-foreground/70 text-sm leading-relaxed mb-6">
-              Black Gold Farmhouse is conveniently located in Gadap Town, Karachi — 15 minutes from Jinnah International Airport.
+              Black Gold Farmhouse is conveniently located in Gadap Town,
+              Karachi - 15 minutes from Jinnah International Airport.
             </p>
 
             {/* Direct Google Maps Link Button */}
@@ -53,7 +59,8 @@ export function ContactMapSection() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-gold text-[#0a0704] hover:bg-gold-soft font-semibold text-sm px-6 py-3 rounded-md transition-all shadow-md hover:shadow-lg"
               >
-                <Navigation className="w-4 h-4" /> Open Navigation in Google Maps <ExternalLink className="w-3.5 h-3.5" />
+                <Navigation className="w-4 h-4" /> Open Navigation in Google
+                Maps <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>
           </div>

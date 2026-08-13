@@ -2,8 +2,20 @@
 
 import React, { useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
-import { Check, CheckCircle2, Phone, MessageSquare, ShieldCheck, Sparkles, Clock, Calendar, Users, Calculator, ArrowRight } from "lucide-react";
-import { GoldButton } from "../../../components/gold-button";
+import {
+  Check,
+  CheckCircle2,
+  Phone,
+  MessageSquare,
+  ShieldCheck,
+  Sparkles,
+  Clock,
+  Calendar,
+  Users,
+  Calculator,
+  ArrowRight,
+} from "lucide-react";
+import { GoldButton } from "../../../../components/gold-button";
 
 /* ── Packages Data with exact April - July 2026 rates ──────────────────── */
 const PACKAGES = [
@@ -135,13 +147,14 @@ export function BookNowClient() {
   useEffect(() => {
     if (preSelectedPkg) {
       const match = PACKAGES.find(
-        (p) => p.id === preSelectedPkg || p.id.includes(preSelectedPkg)
+        (p) => p.id === preSelectedPkg || p.id.includes(preSelectedPkg),
       );
       if (match) setSelectedPkgId(match.id);
     }
   }, [preSelectedPkg]);
 
-  const selectedPkg = PACKAGES.find((p) => p.id === selectedPkgId) || PACKAGES[0];
+  const selectedPkg =
+    PACKAGES.find((p) => p.id === selectedPkgId) || PACKAGES[0];
 
   // Calculate estimated price
   const basePrice = selectedPkg.price;
@@ -187,18 +200,27 @@ Please verify date availability.`;
           Thank You, {name || "Valued Guest"}!
         </h3>
         <p className="text-foreground/75 text-sm md:text-base max-w-lg mx-auto mb-8 leading-relaxed font-light">
-          Your reservation details for <strong className="text-gold">{selectedPkg.name}</strong> on <strong className="text-gold">{date || "your selected date"}</strong> have been dispatched to our head concierge desk.
+          Your reservation details for{" "}
+          <strong className="text-gold">{selectedPkg.name}</strong> on{" "}
+          <strong className="text-gold">{date || "your selected date"}</strong>{" "}
+          have been dispatched to our head concierge desk.
         </p>
 
         <div className="p-6 rounded-lg bg-muted/60 border border-border max-w-md mx-auto mb-8 text-left space-y-2 text-xs">
-          <p className="text-gold uppercase font-semibold tracking-wider mb-2">Booking Breakdown</p>
+          <p className="text-gold uppercase font-semibold tracking-wider mb-2">
+            Booking Breakdown
+          </p>
           <div className="flex justify-between">
             <span className="text-foreground/70">Selected Package:</span>
-            <span className="font-semibold text-foreground">{selectedPkg.name}</span>
+            <span className="font-semibold text-foreground">
+              {selectedPkg.name}
+            </span>
           </div>
           <div className="flex justify-between">
             <span className="text-foreground/70">Estimated Total:</span>
-            <span className="font-bold text-gold text-sm">Rs. {totalPrice.toLocaleString()}/-</span>
+            <span className="font-bold text-gold text-sm">
+              Rs. {totalPrice.toLocaleString()}/-
+            </span>
           </div>
         </div>
 
@@ -224,7 +246,6 @@ Please verify date availability.`;
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
       {/* Left 7 Columns: Package Selector & Form */}
       <div className="lg:col-span-7 space-y-10">
-        
         {/* Step 1: Select Package Card Grid */}
         <div className="bg-card border border-border/80 rounded-xl p-6 sm:p-8 shadow-xl aura-box">
           <div className="flex items-center gap-3 mb-6 pb-4 border-b border-border/60">
@@ -260,8 +281,12 @@ Please verify date availability.`;
                   <h4 className="font-display text-base text-foreground mb-1 leading-snug">
                     {pkg.name}
                   </h4>
-                  <p className="text-[11px] text-foreground/60 mb-3">{pkg.timing}</p>
-                  <p className="font-display text-lg text-gold font-bold">{pkg.priceText}</p>
+                  <p className="text-[11px] text-foreground/60 mb-3">
+                    {pkg.timing}
+                  </p>
+                  <p className="font-display text-lg text-gold font-bold">
+                    {pkg.priceText}
+                  </p>
                 </div>
               );
             })}
@@ -407,7 +432,9 @@ Please verify date availability.`;
           <h3 className="font-display text-2xl text-foreground mb-1">
             {selectedPkg.name}
           </h3>
-          <p className="text-xs text-foreground/60 mb-6">{selectedPkg.timing}</p>
+          <p className="text-xs text-foreground/60 mb-6">
+            {selectedPkg.timing}
+          </p>
 
           <ul className="space-y-3 text-xs text-foreground/80 mb-6 pb-6 border-b border-border/60">
             {selectedPkg.features.map((f, i) => (
@@ -421,24 +448,33 @@ Please verify date availability.`;
           <div className="space-y-2 mb-6 text-sm">
             <div className="flex justify-between text-foreground/70">
               <span>Base Package Rate:</span>
-              <span className="font-semibold text-foreground">Rs. {basePrice.toLocaleString()}/-</span>
+              <span className="font-semibold text-foreground">
+                Rs. {basePrice.toLocaleString()}/-
+              </span>
             </div>
             {extraGuestFee > 0 && (
               <div className="flex justify-between text-foreground/70">
                 <span>Extra Guest Fee ({extraGuests} pax):</span>
-                <span className="font-semibold text-foreground">+Rs. {extraGuestFee.toLocaleString()}/-</span>
+                <span className="font-semibold text-foreground">
+                  +Rs. {extraGuestFee.toLocaleString()}/-
+                </span>
               </div>
             )}
             <div className="flex justify-between text-base font-bold text-foreground pt-3 border-t border-border/50">
               <span>Estimated Total:</span>
-              <span className="text-gold font-display text-2xl">Rs. {totalPrice.toLocaleString()}/-</span>
+              <span className="text-gold font-display text-2xl">
+                Rs. {totalPrice.toLocaleString()}/-
+              </span>
             </div>
           </div>
 
           <div className="p-4 rounded-lg bg-gold/10 border border-gold/30 text-xs text-foreground/80 space-y-1.5">
-            <p className="font-semibold text-gold uppercase tracking-wider">🔒 Booking Guarantee</p>
+            <p className="font-semibold text-gold uppercase tracking-wider">
+              🔒 Booking Guarantee
+            </p>
             <p className="text-[11px] leading-relaxed">
-              50% advance deposit secures your date. Dates are held strictly on a first-come, first-served basis.
+              50% advance deposit secures your date. Dates are held strictly on
+              a first-come, first-served basis.
             </p>
           </div>
         </div>
@@ -449,7 +485,8 @@ Please verify date availability.`;
             Prefer Direct Call Booking?
           </h4>
           <p className="text-xs text-foreground/60 mb-4">
-            Speak directly with our head concierge officer for instant date check:
+            Speak directly with our head concierge officer for instant date
+            check:
           </p>
           <a
             href="tel:+923332973045"
@@ -458,7 +495,9 @@ Please verify date availability.`;
             <span className="flex items-center gap-2">
               <Phone className="w-4 h-4 text-gold" /> +92 333 2973045
             </span>
-            <span className="text-xs text-gold uppercase tracking-wider font-bold">Call Now</span>
+            <span className="text-xs text-gold uppercase tracking-wider font-bold">
+              Call Now
+            </span>
           </a>
         </div>
       </div>

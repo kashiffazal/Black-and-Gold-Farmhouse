@@ -8,7 +8,7 @@ import { Reveal } from "./reveal";
 import { useTheme } from "./theme-provider";
 
 /**
- * PageHero — Luxury unified hero banner section for inner pages.
+ * PageHero - Luxury unified hero banner section for inner pages.
  * Adapts dynamically to Light & Dark themes.
  */
 export function PageHero({
@@ -26,14 +26,13 @@ export function PageHero({
   const isLight = theme === "light";
 
   return (
-    <section className="relative h-[62vh] min-h-[480px] flex items-center justify-center overflow-hidden border-b border-border/40">
+    <section className="relative h-[90vh] min-h-[480px] flex items-center justify-center overflow-hidden border-b border-border/40">
       {/* Background Image with Slow Pan Animation */}
       <div className="absolute inset-0 z-0">
         <Image
           src={bgImage}
           alt={bgAlt}
           fill
-          priority
           className="object-cover slow-pan"
         />
         {isLight ? (

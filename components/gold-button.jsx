@@ -1,17 +1,17 @@
 import Link from "next/link";
 
 /**
- * GoldButton — Reusable button component for the entire site.
+ * GoldButton - Reusable button component for the entire site.
  *
  * Props:
- *   variant   "fill" | "outline"   — Fill style (default: "fill")
- *   beam      boolean              — Adds animated spinning beam border (combinable with any variant)
- *   size      "auto" | "full"      — Width behavior (default: "auto")
- *   href      string               — Renders as Next.js <Link> when provided
- *   onClick   function             — Click handler (button mode)
- *   type      "button" | "submit"  — Button type attribute
- *   className string               — Extra Tailwind classes
- *   children  ReactNode            — Button label
+ *   variant   "fill" | "outline"   - Fill style (default: "fill")
+ *   beam      boolean              - Adds animated spinning beam border (combinable with any variant)
+ *   size      "auto" | "full"      - Width behavior (default: "auto")
+ *   href      string               - Renders as Next.js <Link> when provided
+ *   onClick   function             - Click handler (button mode)
+ *   type      "button" | "submit"  - Button type attribute
+ *   className string               - Extra Tailwind classes
+ *   children  ReactNode            - Button label
  *
  * Examples:
  *   <GoldButton variant="fill">Book Now</GoldButton>
@@ -58,7 +58,7 @@ export function GoldButton({
   /* ── Inner content: beam variant uses a span overlay for hover fill ── */
   const innerContent = beam ? (
     <>
-      {/* Inner background span — sits inside the beam border */}
+      {/* Inner background span - sits inside the beam border */}
       <span
         className={`absolute inset-[2px] rounded-[inherit] transition-all duration-500 z-[-1] ${
           variant === "fill"

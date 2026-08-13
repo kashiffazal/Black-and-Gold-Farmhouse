@@ -9,7 +9,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  
+
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-muted: var(--muted);
@@ -20,10 +20,10 @@
   --color-gold: var(--gold);
   --color-gold-soft: var(--gold-soft);
   --color-gold-deep: var(--gold-deep);
-  
+
   --font-display: var(--font-display);
   --font-body: var(--font-body);
-  
+
   --radius-sm: var(--radius);
 }
 
@@ -31,43 +31,43 @@
   /* Default is Dark */
   --background: oklch(0.09 0.005 60);
   --foreground: oklch(0.96 0.01 85);
-  
+
   --card: oklch(0.13 0.008 70);
   --card-foreground: oklch(0.96 0.01 85);
-  
+
   --muted: oklch(0.18 0.01 70);
   --muted-foreground: oklch(0.72 0.02 85);
-  
+
   --primary: oklch(0.78 0.13 85);
   --primary-foreground: oklch(0.12 0.01 60);
-  
+
   --border: oklch(0.25 0.02 80 / 60%);
-  
+
   --gold: oklch(0.82 0.14 85);
   --gold-soft: oklch(0.88 0.09 88);
   --gold-deep: oklch(0.62 0.13 70);
-  
+
   --radius: 0.625rem;
-  
-  --font-display: 'Cormorant Garamond', ui-serif, serif;
-  --font-body: 'Inter', ui-sans-serif, sans-serif;
+
+  --font-display: "Cormorant Garamond", ui-serif, serif;
+  --font-body: "Inter", ui-sans-serif, sans-serif;
 }
 
 .light {
   --background: oklch(0.985 0.005 90);
   --foreground: oklch(0.18 0.01 60);
-  
+
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.18 0.01 60);
-  
+
   --muted: oklch(0.94 0.01 85);
   --muted-foreground: oklch(0.42 0.02 70);
-  
+
   --primary: oklch(0.62 0.13 70);
   --primary-foreground: oklch(0.985 0.005 90);
-  
+
   --border: oklch(0.88 0.01 85);
-  
+
   --gold: oklch(0.72 0.14 78);
   --gold-soft: oklch(0.82 0.1 82);
   --gold-deep: oklch(0.52 0.13 65);
@@ -84,7 +84,7 @@ html {
   scroll-behavior: smooth;
 }
 
-/* WebKit browsers (Chrome, Safari, Edge) — custom scrollbar */
+/* WebKit browsers (Chrome, Safari, Edge) - custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
 }
@@ -107,61 +107,109 @@ html {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(
-    to bottom,
-    var(--gold),
-    var(--gold-soft)
-  );
+  background: linear-gradient(to bottom, var(--gold), var(--gold-soft));
 }
 
-/* Firefox — custom scrollbar */
+/* Firefox - custom scrollbar */
 * {
   scrollbar-width: thin;
   scrollbar-color: var(--gold-deep) var(--background);
 }
 
 /* Typography Overrides */
-h1, h2, h3, h4, h5, h6, .font-display {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-display {
   font-family: var(--font-display);
 }
 
 /* Animations */
 @keyframes star-drift {
-  0% { background-position: 0 0, 40px 60px; }
-  100% { background-position: 0 -550px, 40px -290px; }
+  0% {
+    background-position:
+      0 0,
+      40px 60px;
+  }
+  100% {
+    background-position:
+      0 -550px,
+      40px -290px;
+  }
 }
 
 @keyframes shimmer {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.5; }
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
 }
 
 @keyframes float-y {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
 }
 
 @keyframes slide-x {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 @keyframes aurora {
-  0% { background-position: 50% 50%, 50% 50%; }
-  100% { background-position: 100% 100%, 0% 0%; }
+  0% {
+    background-position:
+      50% 50%,
+      50% 50%;
+  }
+  100% {
+    background-position:
+      100% 100%,
+      0% 0%;
+  }
 }
 
 @keyframes slow-pan {
-  0% { transform: scale(1); }
-  100% { transform: scale(1.1); }
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
 }
 
 .stars-bg {
-  background-image: 
-    radial-gradient(circle, color-mix(in srgb, var(--gold) 80%, transparent) 1px, transparent 2px), 
-    radial-gradient(circle, color-mix(in srgb, var(--gold-soft) 60%, transparent) 1px, transparent 2px);
-  background-size: 550px 550px, 350px 350px;
-  background-position: 0 0, 40px 60px;
+  background-image:
+    radial-gradient(
+      circle,
+      color-mix(in srgb, var(--gold) 80%, transparent) 1px,
+      transparent 2px
+    ),
+    radial-gradient(
+      circle,
+      color-mix(in srgb, var(--gold-soft) 60%, transparent) 1px,
+      transparent 2px
+    );
+  background-size:
+    550px 550px,
+    350px 350px;
+  background-position:
+    0 0,
+    40px 60px;
   animation: star-drift 40s linear infinite;
 }
 
@@ -180,8 +228,17 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 .aurora-bg {
-  background: radial-gradient(circle at top right, color-mix(in srgb, var(--gold-soft) 20%, transparent) 0%, transparent 40%),
-              radial-gradient(circle at bottom left, color-mix(in srgb, var(--primary) 20%, transparent) 0%, transparent 40%);
+  background:
+    radial-gradient(
+      circle at top right,
+      color-mix(in srgb, var(--gold-soft) 20%, transparent) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      color-mix(in srgb, var(--primary) 20%, transparent) 0%,
+      transparent 40%
+    );
   background-size: 200% 200%;
   animation: aurora 18s ease-in-out infinite alternate;
 }
@@ -209,17 +266,24 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .btn-gold:hover {
   background: linear-gradient(135deg, var(--gold-soft), var(--gold));
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px -12px color-mix(in oklab, var(--gold) 50%, transparent);
+  box-shadow: 0 10px 30px -12px
+    color-mix(in oklab, var(--gold) 50%, transparent);
 }
 
 .aura-box {
   position: relative;
 }
 .aura-box::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: -3px;
-  background: linear-gradient(45deg, var(--gold), transparent, var(--gold-deep), transparent);
+  background: linear-gradient(
+    45deg,
+    var(--gold),
+    transparent,
+    var(--gold-deep),
+    transparent
+  );
   background-size: 200% 200%;
   filter: blur(12px);
   opacity: 0.2;
@@ -236,7 +300,9 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .reveal-init {
   opacity: 0;
   transform: translateY(24px);
-  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
 }
 .reveal-active {
   opacity: 1;
@@ -248,8 +314,8 @@ h1, h2, h3, h4, h5, h6, .font-display {
   display: none;
 }
 .no-scrollbar {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
 }
 
 @keyframes border-spin {
@@ -267,7 +333,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 .beam-border::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 50%;
   left: 50%;
@@ -287,7 +353,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 .beam-border::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 2px;
   background: #14100c;
@@ -296,8 +362,12 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 @keyframes wave-flow {
-  0% { transform: translate(-50%, -50%) rotate(0deg); }
-  100% { transform: translate(-50%, -50%) rotate(360deg); }
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
 }
 
 .wave-bg {
@@ -311,7 +381,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
 
 .wave-bg::before,
 .wave-bg::after {
-  content: '';
+  content: "";
   position: absolute;
   left: 50%;
   width: 250vw;
@@ -340,8 +410,13 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 @keyframes floatY {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-12px); }
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
 }
 
 /* Gold shimmer text pulse */
@@ -350,7 +425,11 @@ h1, h2, h3, h4, h5, h6, .font-display {
 }
 
 @keyframes shimmerPulse {
-  0%, 100% { opacity: 0.5; }
-  50% { opacity: 1; }
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
 }
-

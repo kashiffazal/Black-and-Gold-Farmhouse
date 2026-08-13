@@ -1,11 +1,19 @@
 "use client";
 
 import React, { useState } from "react";
-import { GoldButton } from "../../../components/gold-button";
-import { CheckCircle2, Send, Calendar, Users, Sparkles, Clock, ShieldCheck } from "lucide-react";
+import { GoldButton } from "../../../../components/gold-button";
+import {
+  CheckCircle2,
+  Send,
+  Calendar,
+  Users,
+  Sparkles,
+  Clock,
+  ShieldCheck,
+} from "lucide-react";
 
 /**
- * ContactFormClient — High-End Luxury Concierge Inquiry Console.
+ * ContactFormClient - High-End Luxury Concierge Inquiry Console.
  */
 export function ContactFormClient() {
   const [submitted, setSubmitted] = useState(false);
@@ -33,7 +41,9 @@ export function ContactFormClient() {
           Concierge Inquiry Received
         </h3>
         <p className="text-foreground/75 text-sm md:text-base max-w-md mx-auto mb-8 leading-relaxed font-light">
-          Thank you for choosing Black Gold Farmhouse. Our head concierge has received your request and will contact you via WhatsApp or call within <span className="text-gold font-semibold">15 to 30 minutes</span>.
+          Thank you for choosing Black Gold Farmhouse. Our head concierge has
+          received your request and will contact you via WhatsApp or call within{" "}
+          <span className="text-gold font-semibold">15 to 30 minutes</span>.
         </p>
         <button
           onClick={() => setSubmitted(false)}
@@ -111,11 +121,21 @@ export function ContactFormClient() {
               name="Package"
               className="w-full bg-background/80 border border-border rounded-lg py-3.5 px-4 text-sm focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/30 transition-all text-foreground appearance-none min-w-0"
             >
-              <option value="22H Overnight Weekend">22H Overnight Weekend (Rs 110k)</option>
-              <option value="22H Overnight Weekday">22H Overnight Weekday (Rs 85k)</option>
-              <option value="10H Day Picnic">10H Day Picnic (Rs 35k-50k)</option>
-              <option value="10H Night Party">10H Night Party (Rs 45k-65k)</option>
-              <option value="Grand Event">Grand Event / Wedding (50-100+ Pax)</option>
+              <option value="22H Overnight Weekend">
+                22H Overnight Weekend (Rs 110k)
+              </option>
+              <option value="22H Overnight Weekday">
+                22H Overnight Weekday (Rs 85k)
+              </option>
+              <option value="10H Day Picnic">
+                10H Day Picnic (Rs 35k-50k)
+              </option>
+              <option value="10H Night Party">
+                10H Night Party (Rs 45k-65k)
+              </option>
+              <option value="Grand Event">
+                Grand Event / Wedding (50-100+ Pax)
+              </option>
             </select>
           </div>
           <div>
@@ -141,7 +161,7 @@ export function ContactFormClient() {
           <textarea
             name="Message"
             rows="4"
-            placeholder="Tell us about your event — family reunion, birthday surprise, corporate retreat, or specific setup requirements..."
+            placeholder="Tell us about your event - family reunion, birthday surprise, corporate retreat, or specific setup requirements..."
             className="w-full bg-background/80 border border-border rounded-lg py-3.5 px-4 text-sm focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/30 transition-all text-foreground"
           ></textarea>
         </div>
@@ -155,16 +175,20 @@ export function ContactFormClient() {
             className="py-4 text-xs uppercase tracking-[0.3em]"
             disabled={loading}
           >
-            {loading ? "Processing Concierge Request..." : "Submit Reservation Request"}
+            {loading
+              ? "Processing Concierge Request..."
+              : "Submit Reservation Request"}
           </GoldButton>
         </div>
 
         <div className="flex items-center justify-center gap-6 text-[11px] text-foreground/50 pt-3">
           <span className="flex items-center gap-1.5">
-            <ShieldCheck className="w-3.5 h-3.5 text-gold" /> No Advance Deposit Required for Inquiry
+            <ShieldCheck className="w-3.5 h-3.5 text-gold" /> No Advance Deposit
+            Required for Inquiry
           </span>
           <span className="flex items-center gap-1.5">
-            <Clock className="w-3.5 h-3.5 text-gold" /> 24/7 Fast WhatsApp Callback
+            <Clock className="w-3.5 h-3.5 text-gold" /> 24/7 Fast WhatsApp
+            Callback
           </span>
         </div>
       </form>
