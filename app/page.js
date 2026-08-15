@@ -18,22 +18,31 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
       <HomeHero />
+
       {/* About Section */}
       <HomeAbout />
+
       {/* Cinematic Golden Hour Banner */}
       <HomeCinematicBanner />
+
       {/* Featured Experiences Grid */}
       <HomeFeaturedExperiences />
+
       {/* Testimonials Marquee */}
       <HomeTestimonials />
+
       {/* Featured Rate List Packages */}
       <HomeFeaturedPackages />
+
       {/* Video Reel Showcase */}
       <HomeVideoReel />
+
       {/* Booking Form Console */}
       <HomeBookingForm />
+
       {/* Gallery Preview */}
       <HomeGalleryPreview />
+
       {/* Pre-Footer CTA */}
       <PreFooterCta bgImage="/images/1.jpeg" />
     </div>
