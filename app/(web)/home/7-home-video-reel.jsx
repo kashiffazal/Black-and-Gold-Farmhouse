@@ -7,7 +7,7 @@ import { Reveal } from "../../../components/reveal";
 import { VideoShowcaseModal } from "../../../components/gallery-lightbox";
 
 /**
- * HomeVideoReel — Section 6.8: Estate Video Highlights
+ * HomeVideoReel - Section 6.8: Estate Video Highlights
  * Displays video thumbnails with pop-up player modal.
  */
 export default function HomeVideoReel() {

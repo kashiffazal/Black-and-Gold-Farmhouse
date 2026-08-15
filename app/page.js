@@ -10,7 +10,7 @@ import HomeGalleryPreview from "./(web)/home/9-home-gallery-preview";
 import { PreFooterCta } from "../components/pre-footer-cta";
 
 /**
- * Home Page — Black Gold Farmhouse
+ * Home Page - Black Gold Farmhouse
  * Orchestrates modular page sections imported directly from app/components/
  */
 export default function Home() {

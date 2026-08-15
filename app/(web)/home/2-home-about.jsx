@@ -5,7 +5,7 @@ import Image from "next/image";
 import { Reveal } from "../../../components/reveal";
 
 /**
- * HomeAbout — Section 6.3: About Black Gold Farmhouse
+ * HomeAbout - Section 6.3: About Black Gold Farmhouse
  * Features estate image collage, stat badges, and brand introduction.
  */
 export default function HomeAbout() {

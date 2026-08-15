@@ -22,7 +22,7 @@ const cormorant = Cormorant_Garamond({
 export const metadata = {
   metadataBase: new URL("https://blackgoldfarmhouse.com"),
   title: {
-    default: "Black Gold Farmhouse — Karachi's Premier Luxury Retreat",
+    default: "Black Gold Farmhouse - Karachi's Premier Luxury Retreat",
     template: "%s | Black Gold Farmhouse",
   },
   description:
@@ -49,7 +49,7 @@ export const metadata = {
     locale: "en_PK",
     url: "https://blackgoldfarmhouse.com",
     siteName: "Black Gold Farmhouse",
-    title: "Black Gold Farmhouse — Karachi's Premier Luxury Family Retreat",
+    title: "Black Gold Farmhouse - Karachi's Premier Luxury Family Retreat",
     description:
       "Karachi's most exclusive 100% private luxury farmhouse. Pristine swimming pools, 24/7 heavy generator backup, indoor AC games lounge, and luxury suites.",
     images: [
@@ -69,7 +69,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Black Gold Farmhouse — Karachi's Premier Luxury Family Retreat",
+    title: "Black Gold Farmhouse - Karachi's Premier Luxury Family Retreat",
     description:
       "Karachi's most exclusive 100% private luxury farmhouse. Pristine swimming pools, 24/7 heavy generator backup, indoor AC games lounge, and luxury suites.",
     images: ["/logo.png"],

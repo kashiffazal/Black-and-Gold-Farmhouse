@@ -9,7 +9,7 @@ const WHATSAPP_LINK =
   "https://wa.me/923332973045?text=Hello%20Black%20Gold%20Farmhouse,%20I%20would%20like%20to%20inquire%20about%20booking%20dates.";
 
 /**
- * ContactGuaranteeSection — Bespoke Reservation & Inquiry Console (Split Section)
+ * ContactGuaranteeSection - Bespoke Reservation & Inquiry Console (Split Section)
  * Left 5 Columns: The Black Gold Guarantee (Exactly 2 Feature Cards & Custom Event Box)
  * Right 7 Columns: High-End Concierge Contact Form
  */

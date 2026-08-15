@@ -5,7 +5,7 @@ import { Reveal } from "../../../../components/reveal";
 import { BookNowClient } from "./1-sub-book-now-client";
 
 /**
- * ReservationConsoleSection — Section 2: Main Reservation Console Section for Book Now page.
+ * ReservationConsoleSection - Section 2: Main Reservation Console Section for Book Now page.
  */
 export function ReservationConsoleSection() {
   return (

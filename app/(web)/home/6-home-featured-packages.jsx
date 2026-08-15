@@ -6,7 +6,7 @@ import { Reveal } from "../../../components/reveal";
 import { GoldButton } from "../../../components/gold-button";
 
 /**
- * HomeFeaturedPackages — Section 6.7: Featured Rate List Packages
+ * HomeFeaturedPackages - Section 6.7: Featured Rate List Packages
  * Renders 10H & 22H rate cards with beam-border highlights.
  */
 export default function HomeFeaturedPackages() {

@@ -7,7 +7,7 @@ import { Reveal } from "../../../components/reveal";
 import { GalleryGrid } from "../../../components/gallery-lightbox";
 
 /**
- * HomeGalleryPreview — Section 6.10: Photo & Video Gallery Preview
+ * HomeGalleryPreview - Section 6.10: Photo & Video Gallery Preview
  * Lightbox grid preview with photos and video walkthroughs.
  */
 export default function HomeGalleryPreview() {

@@ -5,7 +5,7 @@ import { MessageSquare, ShieldCheck } from "lucide-react";
 import { Reveal } from "../../../../components/reveal";
 
 /**
- * FAQConciergeBar — Direct WhatsApp Concierge Assistance Bar for FAQ page.
+ * FAQConciergeBar - Direct WhatsApp Concierge Assistance Bar for FAQ page.
  */
 export function FAQConciergeBar() {
   return (

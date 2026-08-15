@@ -6,7 +6,7 @@ import { Reveal } from "../../../components/reveal";
 import { GoldButton } from "../../../components/gold-button";
 
 /**
- * HomeCinematicBanner — Section 6.4: Golden Hour Cinematic Banner
+ * HomeCinematicBanner - Section 6.4: Golden Hour Cinematic Banner
  * Full-width banner featuring estate lawn background and dual CTAs.
  */
 export default function HomeCinematicBanner() {

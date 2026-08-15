@@ -12,7 +12,7 @@ const WHATSAPP_LINK =
   "https://wa.me/923332973045?text=Hello%20Black%20Gold%20Farmhouse,%20I%20would%20like%20to%20inquire%20about%20booking%20dates.";
 
 /**
- * ContactTouchpoints — Section 2: Executive Touchpoints Grid (Phone/WhatsApp, Address, Socials & Email).
+ * ContactTouchpoints - Section 2: Executive Touchpoints Grid (Phone/WhatsApp, Address, Socials & Email).
  */
 export function ContactTouchpoints() {
   return (

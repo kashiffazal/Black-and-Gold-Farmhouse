@@ -7,7 +7,7 @@ import { Reveal } from "../../../components/reveal";
 import { GoldButton } from "../../../components/gold-button";
 
 /**
- * HomeBookingForm — Section 6.9: Booking Reservation Console
+ * HomeBookingForm - Section 6.9: Booking Reservation Console
  * Features image/perks side panel and reservation form dispatching to WhatsApp.
  */
 export default function HomeBookingForm() {

@@ -12,7 +12,7 @@ export const metadata = {
 };
 
 /**
- * GalleryPage — Photos & Videos Gallery using modular sections.
+ * GalleryPage - Photos & Videos Gallery using modular sections.
  */
 export default function GalleryPage() {
   return (

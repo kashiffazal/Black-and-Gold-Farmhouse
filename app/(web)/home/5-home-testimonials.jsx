@@ -43,7 +43,7 @@ const REVIEWS = [
 ];
 
 /**
- * HomeTestimonials — Section 6.6: Guest Stories Marquee
+ * HomeTestimonials - Section 6.6: Guest Stories Marquee
  * Continuous infinite marquee track with guest review cards.
  */
 export default function HomeTestimonials() {

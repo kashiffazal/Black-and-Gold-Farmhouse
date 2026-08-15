@@ -81,7 +81,7 @@ const EXPERIENCE_PILLARS = [
 ];
 
 /**
- * ExperiencePillars — Extracted exact pillars component from original page code.
+ * ExperiencePillars - Extracted exact pillars component from original page code.
  */
 export function ExperiencePillars() {
   return (

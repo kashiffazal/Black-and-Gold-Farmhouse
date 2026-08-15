@@ -52,7 +52,7 @@ const EXPERIENCES = [
 ];
 
 /**
- * HomeFeaturedExperiences — Section 6.5: Featured Experiences Grid
+ * HomeFeaturedExperiences - Section 6.5: Featured Experiences Grid
  * Renders 6 interactive amenity cards linked to /experience.
  */
 export default function HomeFeaturedExperiences() {

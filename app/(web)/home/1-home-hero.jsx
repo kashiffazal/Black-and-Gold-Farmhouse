@@ -6,7 +6,7 @@ import { GoldButton } from "../../../components/gold-button";
 import { useTheme } from "../../../components/theme-provider";
 
 /**
- * HomeHero — Full-screen Hero with Video Background (/videos/v10.mp4) & Cycling Text Content.
+ * HomeHero - Full-screen Hero with Video Background (/videos/v10.mp4) & Cycling Text Content.
  * Responsive & optimized for BOTH Light and Dark themes.
  */
 
@@ -27,7 +27,7 @@ const SLIDES = [
     line1: "Create",
     accent: "Memories",
     line2: "That Last Forever",
-    sub: "From intimate family gatherings to grand celebrations — every event here is a masterpiece of luxury and unforgettable joy.",
+    sub: "From intimate family gatherings to grand celebrations - every event here is a masterpiece of luxury and unforgettable joy.",
     cta: { label: "Explore Packages", href: "/packages" },
   },
   {

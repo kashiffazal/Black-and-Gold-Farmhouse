@@ -14,7 +14,7 @@ export const metadata = {
 };
 
 /**
- * BookNow Page — Executive Online Reservation Portal using modular section components.
+ * BookNow Page - Executive Online Reservation Portal using modular section components.
  */
 export default function BookNowPage() {
   return (

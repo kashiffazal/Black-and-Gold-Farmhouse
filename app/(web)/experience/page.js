@@ -5,16 +5,16 @@ import { ExperienceTimeline } from "./components/3-experience-timeline";
 import { PreFooterCta } from "../../../components/pre-footer-cta";
 
 /**
- * Experience page metadata — SEO optimized
+ * Experience page metadata - SEO optimized
  */
 export const metadata = {
-  title: "The Experience — Black Gold Farmhouse",
+  title: "The Experience - Black Gold Farmhouse",
   description:
     "Discover world-class amenities at Black Gold Farmhouse: Big adult pool (3.5-5.75 ft) & kids pool with slides, AC snooker room, carrom & foosball, fish pond & wall fountain, BBQ pit, and royal AC suites.",
 };
 
 /**
- * ExperiencePage — Luxury Experience overview page using modular sections.
+ * ExperiencePage - Luxury Experience overview page using modular sections.
  */
 export default function ExperiencePage() {
   return (

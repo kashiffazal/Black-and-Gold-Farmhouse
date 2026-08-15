@@ -19,7 +19,7 @@ const GOOGLE_MAPS_LINK = "https://maps.app.goo.gl/rKQcQ96cM2bsT7ne9?g_st=ipc";
 const WHATSAPP_LINK = "https://wa.me/923332973045?text=Hello%20Black%20Gold%20Farmhouse,%20I%20would%20like%20to%20inquire%20about%20booking%20dates.";
 
 /**
- * ContactPage — Ultra-Luxury Contact Experience using modular sections.
+ * ContactPage - Ultra-Luxury Contact Experience using modular sections.
  */
 export default function ContactPage() {
   return (

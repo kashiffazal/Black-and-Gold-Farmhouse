@@ -28,7 +28,7 @@ const PROMISES = [
 ];
 
 /**
- * BookNowPromises — Section 3: Included in Every Reservation Promises Grid.
+ * BookNowPromises - Section 3: Included in Every Reservation Promises Grid.
  */
 export function BookNowPromises() {
   return (

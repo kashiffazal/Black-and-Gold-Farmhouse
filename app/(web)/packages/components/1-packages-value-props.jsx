@@ -4,7 +4,7 @@ import React from "react";
 import { ShieldCheck, Clock, Users, Zap } from "lucide-react";
 
 /**
- * PackagesValueProps — Value proposition guarantees bar for packages page.
+ * PackagesValueProps - Value proposition guarantees bar for packages page.
  */
 export function PackagesValueProps() {
   return (

@@ -41,7 +41,7 @@ const TIMELINE_STEPS = [
 ];
 
 /**
- * ExperienceTimeline — Extracted exact timeline component from original page code.
+ * ExperienceTimeline - Extracted exact timeline component from original page code.
  */
 export function ExperienceTimeline() {
   return (
