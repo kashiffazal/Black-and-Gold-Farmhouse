@@ -20,7 +20,7 @@ export function PackagesValueProps() {
                 Official Rates
               </h4>
               <p className="text-foreground/60 text-xs mt-0.5">
-                April - July 2026 rate list
+                September - November 2026 rate list
               </p>
             </div>
           </div>

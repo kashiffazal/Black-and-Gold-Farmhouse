@@ -13,7 +13,7 @@ import {
 import { GoldButton } from "../../../../components/gold-button";
 
 /* ────────────────────────────────────────────────────────────────────
- * Authentic Rate List Data - April-July 2026 (From packages.jpeg)
+ * Authentic Rate List Data - September-November 2026 (From official rate sheet)
  * ────────────────────────────────────────────────────────────────── */
 
 // 22 Hours Slots
@@ -63,7 +63,7 @@ const TEN_HOUR_PACKAGES = [
   {
     title: "Weekday Morning 10H Slot",
     timing: "Mon to Thurs (8:00 AM – 6:00 PM)",
-    price: "Rs. 35,000/-",
+    price: "Rs. 25,000/-",
     acInfo: "AC Timings: 5 Hours Max (Time of your Choice)",
     desc: "Daytime 10-hour slot perfect for daytime family picnics and pool parties.",
     featured: false,
@@ -79,7 +79,7 @@ const TEN_HOUR_PACKAGES = [
   {
     title: "Weekday Night 10H Slot",
     timing: "Mon to Thurs (8:00 PM – 6:00 AM)",
-    price: "Rs. 45,000/-",
+    price: "Rs. 35,000/-",
     acInfo: "AC Timings: 5 Hours Max (Time of your Choice)",
     desc: "Nighttime 10-hour slot for evening poolside gatherings under ambient lights.",
     featured: false,
@@ -95,7 +95,7 @@ const TEN_HOUR_PACKAGES = [
   {
     title: "Weekend Morning 10H Slot",
     timing: "Fri to Sun & Public Holidays (8:00 AM – 6:00 PM)",
-    price: "Rs. 50,000/-",
+    price: "Rs. 40,000/-",
     acInfo: "AC Timings: 5 Hours Max (Time of your Choice)",
     desc: "Weekend day slot for family get-togethers and kids pool fun.",
     featured: true,
@@ -112,7 +112,7 @@ const TEN_HOUR_PACKAGES = [
   {
     title: "Weekend Night 10H Slot",
     timing: "Fri to Sun & Public Holidays (8:00 PM – 6:00 AM)",
-    price: "Rs. 65,000/-",
+    price: "Rs. 55,000/-",
     acInfo: "AC Timings: 5 Hours Max (Time of your Choice)",
     desc: "Weekend night slot for grand evening parties & starlit celebrations.",
     featured: false,

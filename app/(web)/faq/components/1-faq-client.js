@@ -24,7 +24,7 @@ const FAQ_CATEGORIES = [
       },
       {
         q: "What are the official rates for 10 Hours Day/Night picnics?",
-        a: "Weekday 10H Day (8 AM-6 PM) is Rs. 35,000/- | Weekday 10H Night (8 PM-6 AM) is Rs. 45,000/-. Weekend 10H Day is Rs. 50,000/- | Weekend 10H Night is Rs. 65,000/-.",
+        a: "Weekday 10H Day (8 AM-6 PM) is Rs. 25,000/- | Weekday 10H Night (8 PM-6 AM) is Rs. 35,000/-. Weekend 10H Day is Rs. 40,000/- | Weekend 10H Night is Rs. 55,000/-.",
       },
       {
         q: "How many guests are included in standard packages?",

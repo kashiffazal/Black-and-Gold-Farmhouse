@@ -18,7 +18,7 @@ export default function HomeFeaturedPackages() {
         <Reveal>
           <div className="text-center mb-20">
             <p className="text-gold uppercase tracking-[0.4em] text-xs font-semibold mb-6">
-              Official Rate List (April - July 2026)
+              Official Rate List (September - November 2026)
             </p>
             <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-foreground">
               Featured Packages
@@ -36,10 +36,10 @@ export default function HomeFeaturedPackages() {
               </p>
               <div className="mb-8">
                 <span className="text-3xl font-display text-gold">
-                  Rs. 35,000/-
+                  Rs. 25,000/-
                 </span>
                 <span className="text-card-foreground/50 text-xs block mt-1">
-                  Morning Slot (Night Slot: Rs. 45,000)
+                  Morning Slot (Night Slot: Rs. 35,000)
                 </span>
               </div>
               <ul className="space-y-4 mb-8 text-sm text-card-foreground/80">

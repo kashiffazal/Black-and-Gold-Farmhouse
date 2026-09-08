@@ -9,7 +9,7 @@ import { PreFooterCta } from "../../../components/pre-footer-cta";
 export const metadata = {
   title: "Frequently Asked Questions - Black Gold Farmhouse",
   description:
-    "Official FAQ for Black Gold Farmhouse: rate list (April-July 2026), pool depth & timing, generator backup policy, maximum capacity, and reservation rules.",
+    "Official FAQ for Black Gold Farmhouse: rate list (September-November 2026), pool depth & timing, generator backup policy, maximum capacity, and reservation rules.",
 };
 
 /**

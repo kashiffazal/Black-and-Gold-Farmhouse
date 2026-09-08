@@ -9,7 +9,7 @@ import { PreFooterCta } from "../../../components/pre-footer-cta";
 export const metadata = {
   title: "Packages & Official Rate List - Black Gold Farmhouse",
   description:
-    "Official rate list (April-July 2026) for Black Gold Farmhouse Karachi: 22-hour overnight slots, 10-hour day/night slots, and event charges with generator included.",
+    "Official rate list (September-November 2026) for Black Gold Farmhouse Karachi: 22-hour overnight slots, 10-hour day/night slots, and event charges with generator included.",
 };
 
 /**
@@ -22,7 +22,7 @@ export default function PackagesPage() {
       <PageHero
         title="Official Rate List &"
         highlightTitle="Packages"
-        description="Official rates (April-July 2026) for 22-hour overnight stays, 10-hour day/night slots, and grand event bookings."
+        description="Official rates (September-November 2026) for 22-hour overnight stays, 10-hour day/night slots, and grand event bookings."
         breadcrumbText="Packages"
         bgImage="/images/7.jpeg"
         bgAlt="Black Gold Farmhouse pool and estate"

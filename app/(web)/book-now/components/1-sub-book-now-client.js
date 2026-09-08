@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import { GoldButton } from "../../../../components/gold-button";
 
-/* ── Packages Data with exact April - July 2026 rates ──────────────────── */
+/* ── Packages Data with exact September - November 2026 rates ──────────────────── */
 const PACKAGES = [
   {
     id: "22h-weekend",
@@ -55,8 +55,8 @@ const PACKAGES = [
     id: "10h-weekday-day",
     name: "10 Hours Weekday Day Picnic",
     timing: "Mon - Thu Morning Slot (8 AM to 6 PM)",
-    price: 35000,
-    priceText: "Rs. 35,000/-",
+    price: 25000,
+    priceText: "Rs. 25,000/-",
     popular: false,
     tag: "Day Picnic",
     features: [
@@ -70,8 +70,8 @@ const PACKAGES = [
     id: "10h-weekday-night",
     name: "10 Hours Weekday Night Slot",
     timing: "Mon - Thu Night Slot (8 PM to 6 AM)",
-    price: 45000,
-    priceText: "Rs. 45,000/-",
+    price: 35000,
+    priceText: "Rs. 35,000/-",
     popular: false,
     tag: "Night Slot",
     features: [
@@ -85,8 +85,8 @@ const PACKAGES = [
     id: "10h-weekend-day",
     name: "10 Hours Weekend Day Picnic",
     timing: "Fri - Sun Morning Slot (8 AM to 6 PM)",
-    price: 50000,
-    priceText: "Rs. 50,000/-",
+    price: 40000,
+    priceText: "Rs. 40,000/-",
     popular: false,
     tag: "Day Picnic",
     features: [
@@ -100,8 +100,8 @@ const PACKAGES = [
     id: "10h-weekend-night",
     name: "10 Hours Weekend Night Slot",
     timing: "Fri - Sun Night Slot (8 PM to 6 AM)",
-    price: 65000,
-    priceText: "Rs. 65,000/-",
+    price: 55000,
+    priceText: "Rs. 55,000/-",
     popular: false,
     tag: "Night Slot",
     features: [
